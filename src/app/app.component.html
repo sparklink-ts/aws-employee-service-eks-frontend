@@ -1,0 +1,39 @@
+ 
+ <header class = "header">
+  <div class = "div-container">
+  	 <div class="center-div">
+    	<span> <h3>EMPLOYEE MANAGEMENT SYSTEM (STS-EMS)</h3></span>
+    </div>
+  </div>
+</header>
+
+
+
+
+<nav class="navbar navbar-expand-sm bg-primary navbar-dark">
+
+	<ul class="navbar-nav dropdown">
+        <li class="nav-item dropbtn" style="width: 250px">
+            <h5>Employee Service1</h5>
+          <ul class="dropdown-content" style="width: 100%">
+				  <a routerLink="employees" routerLinkActive="active" class="nav-link">Employee Details</a>
+				  <!-- <a routerLink="employee-complete-details" routerLinkActive="active" class="nav-link"  style="">Employee Complete Details</a> -->
+			      <a routerLink="create-employee" routerLinkActive="active" class="nav-link" >Add Employee Details</a>
+			      <a routerLink="update-employee" routerLinkActive="active" class="nav-link" >Update Employee Details</a>
+				  <a routerLink="delete-employee" routerLinkActive="active" class="nav-link" >Delete Employee Details</a>
+          </ul>
+        </li>
+      </ul>
+
+	
+</nav>
+<h5 class="text-center" style="background-color:LightBlue; color:lightseagreen; font-style:Italic;" > {{title}} </h5>
+<!-- <div class = "container"> -->
+<div style="height: 100%; width: 100%">
+  <router-outlet></router-outlet>
+</div>
+<footer class = "footer">
+  <div class = "container">
+    <span>SparkLink Technology Services All Rights Reserved 2022 - 2026 &#64;</span>
+  </div>
+</footer>

@@ -1,0 +1,38 @@
+.table-container {
+  /* Set a fixed height for vertical scrolling */
+  height: 300px; /* Adjust as needed */
+  overflow-y: auto; /* Enable vertical scrollbar when content exceeds height */
+
+  /* Set a fixed width or max-width for horizontal scrolling */
+  max-width: 100%; /* Or a fixed width like 800px */
+  overflow-x: auto; /* Enable horizontal scrollbar when content exceeds width */
+  background-color: red;
+}
+
+/* Optional: Ensure table cells don't wrap to force horizontal scrolling */
+.table-container table {
+  white-space: nowrap; /* Prevents text wrapping in cells */
+}
+
+.div-container {
+  display: flex;
+  justify-content: center; /* Centers content horizontally */
+  align-items: center;     /* Centers content vertically */
+  /*height: 100vh; */          /* Ensures the container takes up the full viewport height */
+  height: 40px;
+  /* Add any other styling for the container */
+  background-color: transparent;
+  padding-top: 10px;
+  
+}
+
+.center-div {
+  /* Add styling for the inner div (e.g., width, background color) */
+  width: 50%;
+  background-color: transparent;
+  padding-top: 4px;
+  padding-bottom: 20px;
+  padding-left: 50px;
+  padding-right: 10px;
+  
+}

@@ -1,0 +1,14 @@
+.table-container {
+  /* Set a fixed height for vertical scrolling */
+  height: 500px; /* Adjust as needed */
+  overflow-y: auto; /* Enable vertical scrollbar when content exceeds height */
+
+  /* Set a fixed width or max-width for horizontal scrolling */
+  max-width: 100%; /* Or a fixed width like 800px */
+  overflow-x: auto; /* Enable horizontal scrollbar when content exceeds width */
+}
+
+/* Optional: Ensure table cells don't wrap to force horizontal scrolling */
+.table-container table {
+  white-space: nowrap; /* Prevents text wrapping in cells */
+}

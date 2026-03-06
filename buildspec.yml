@@ -1,0 +1,27 @@
+version: 0.2
+
+env:
+  variables:
+    CACHE_CONTROL: "86400"
+    S3_BUCKET: "{{S3_BUCKET}}"
+    BUILD_FOLDER: "dist"
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 22.17.0 # Specify a supported Node.js version
+    commands:
+      # Install Angular CLI globally, as it's not pre-installed in the default CodeBuild environment
+      - echo Installing project dependencies...
+      - npm install --force
+      - npm install -g @angular/cli
+  build:
+    commands:
+      - echo Build started on `date`
+      # Use the Angular CLI to build the project for production, outputting to the 'dist' folder
+      - ng build --configuration production
+artifacts:
+  files:
+    - '**/*'
+  base-directory: 'dist*' # Specifies the root of the artifacts to upload
+  discard-paths: yes # Discard the base-directory prefix in the output artifact
